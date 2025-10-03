@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <title>Tech Radar</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- (опционально) свой CSS -->
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <h1 style="margin-top:0">Tech Radar</h1>
+  <p>DevOps TechRadar Magnit OMNI</p>
+
+  <!-- Контейнер с отступами для радара -->
+  <div class="radar-wrapper">
+    <!-- Пустой SVG — сюда отрисуется радар -->
+    <svg id="radar"></svg>
+  </div>
+
+  <!-- Зависимости: d3 + релизный radar.js от Zalando -->
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <script src="https://zalando.github.io/tech-radar/release/radar-0.12.js"></script>
+  <!-- Ваши данные/конфиг -->
+  <script src="./data/radar.js"></script>
+</body>
+</html>
